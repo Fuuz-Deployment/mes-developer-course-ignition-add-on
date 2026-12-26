@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "visibility": "public",
+  "overview": {
+    "tagline": "Feeds the MES Developer Course app from Ignition, and sends orders and andon light colors back to the machines.",
+    "categories": ["Developer tools", "Manufacturing"],
+    "mainImage": { "file": "images/main.png", "alt": "Four machines linked to Ignition, and Ignition linked to the MES in Fuuz" },
+    "description": [
+      "This add-on connects the packaging line in the MES Developer Course app to Ignition. It is the package for part 2, modules 11 and 12, of Connect Ignition to Fuuz, a hands-on course in the Fuuz LMS.",
+      "It holds three flows. One sends machine states, counts and faults from Ignition to the manufacturing execution system (MES). One writes a loaded order to the machine's tags. One sets the machine's stack light when an operator calls for help.",
+      "Ignition brings four different machines to one standard, so the MES receives the same signals as before and needs no changes.",
+      "Every machine is simulated by Fuuz Kojo, part of the Factory Simulation Suite, so no plant equipment is needed."
+    ],
+    "highlights": [
+      { "title": "The MES stays as it is", "body": "The add-on uses the same topic and signals as the course's own edge flows. Switch one route off and the other on." },
+      { "title": "Four machines, one standard", "body": "Ignition translates each machine's own states and numbers before they reach Fuuz." },
+      { "title": "Orders and lights go back", "body": "A loaded order and the andon light color are written to the machine through Ignition." }
+    ],
+    "screenshots": []
+  },
+  "pricing": { "model": "free", "detail": "Free to use for learning Fuuz." },
+  "support": {
+    "email": "sales@fuuz.com",
+    "url": "",
+    "sla": "No service level agreement. Questions and issues through the Fuuz Community.",
+    "phone": ""
+  },
+  "security": {
+    "residency": "Only in your own Ignition gateway and Fuuz environment",
+    "external": false,
+    "externalDetail": "",
+    "certs": "",
+    "notes": "Course material with example data and no credentials. Install it in a training or sandbox application, not production."
+  },
+  "install": {
+    "prerequisites": [
+      "A Fuuz app on 2026.12 or later with the finished MES Developer Course: built in its labs, or installed from its course, Solution and Andon Add-on packages",
+      "Ignition 8.3 or later with the Fuuz module, from fuuz.com/platform/ignition",
+      "A Fuuz Device Gateway with the Ignition driver",
+      "Fuuz Kojo, from the Factory Simulation Suite listing, for the simulated machines"
+    ],
+    "steps": [
+      { "text": "Download the course files zip from the link on the Documentation page. Import the line's tags and Perspective project from the folder part-2 into Ignition, as in module 11.", "image": "" },
+      { "text": "Install this add-on in the MES Developer Course app. Ignition 01 installs switched off.", "image": "" },
+      { "text": "Replace the two placeholders in subscriptions.graphql with your own ids, and run it once in the API Explorer. It creates 27 tag subscriptions.", "image": "" },
+      { "text": "Open Ignition 01 in the flow designer. In each Device Subscription node, select the subscription its note names. Save and deploy.", "image": "" },
+      { "text": "Switch off Edge 01, Edge 02 and Edge 03, then switch on Ignition 01.", "image": "" },
+      { "text": "For order download and andon lights, follow module 12.", "image": "" }
+    ],
+    "after": "All four machines show their state in the MES, and Edge 01, 02 and 03 are off while Ignition 01 is on."
+  }
+}
