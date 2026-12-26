@@ -42,7 +42,7 @@
     "steps": [
       { "text": "Download the course files zip from the link on the Documentation page. Import the line's tags and Perspective project from the folder part-2 into Ignition, as in module 11.", "image": "" },
       { "text": "Install this add-on in the MES Developer Course app. Ignition 01 installs switched off.", "image": "" },
-      { "text": "Replace the two placeholders in subscriptions.graphql with your own ids, and run it once in the API Explorer. It creates 27 tag subscriptions.", "image": "" },
+      { "text": "In the folder part-2, replace the two placeholders in subscriptions.graphql with your own ids, and run it once in the API Explorer. It creates 27 tag subscriptions.", "image": "" },
       { "text": "Open Ignition 01 in the flow designer. In each Device Subscription node, select the subscription its note names. Save and deploy.", "image": "" },
       { "text": "Switch off Edge 01, Edge 02 and Edge 03, then switch on Ignition 01.", "image": "" },
       { "text": "For order download and andon lights, follow module 12.", "image": "" }
