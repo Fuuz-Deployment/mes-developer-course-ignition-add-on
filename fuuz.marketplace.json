@@ -11,6 +11,6 @@
     "onprem": { "supported": true,  "minVersion": "2026.12.0", "notes": "Needs the finished MES Developer Course app, a Fuuz Device Gateway and Ignition 8.3 or later" },
     "edge":   { "supported": false, "minVersion": "",          "notes": "" }
   },
-  "package": { "path": "MES Developer Course Ignition Add-on@1.1.0.fuuz" },
-  "dependsOn": [{ "id": "mes-developer-course", "minVersion": "1.3.0" }]
+  "package": { "path": "MES Developer Course Ignition Add-on@1.2.0.fuuz" },
+  "dependsOn": [{ "id": "mes-developer-course", "minVersion": "1.18.0" }]
 }

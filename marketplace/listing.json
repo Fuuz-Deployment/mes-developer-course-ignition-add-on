@@ -7,14 +7,16 @@
     "mainImage": { "file": "images/main.png", "alt": "Four machines linked to Ignition, and Ignition linked to the MES in Fuuz" },
     "description": [
       "This add-on connects the packaging line in the MES Developer Course app to Ignition. It is the package for part 2, modules 11 and 12, of Connect Ignition to Fuuz, a hands-on course in the Fuuz LMS.",
-      "It holds three flows. One sends machine states, counts and faults from Ignition to the manufacturing execution system (MES). One writes a loaded order to the machine's tags. One sets the machine's stack light when an operator calls for help.",
+      "Its flows work in both directions. One sends machine states, counts and faults from Ignition to the manufacturing execution system (MES). One writes a loaded order to the machine's tags. One sets the machine's stack light when an operator calls for help.",
+      "Seven Fuuz screens show the line live from Ignition's tags: an overview, each machine, alarms, the shift, work orders, calls for help and the connection. A planner can send a speed target and a message from Fuuz to the operator in Ignition.",
       "Ignition brings four different machines to one standard, so the MES receives the same signals as before and needs no changes.",
       "Every machine is simulated by Fuuz Kojo, part of the Factory Simulation Suite, so no plant equipment is needed."
     ],
     "highlights": [
       { "title": "The MES stays as it is", "body": "The add-on uses the same topic and signals as the course's own edge flows. Switch one route off and the other on." },
       { "title": "Four machines, one standard", "body": "Ignition translates each machine's own states and numbers before they reach Fuuz." },
-      { "title": "Orders and lights go back", "body": "A loaded order and the andon light color are written to the machine through Ignition." }
+      { "title": "Orders and lights go back", "body": "A loaded order and the andon light color are written to the machine through Ignition." },
+      { "title": "The same line, live in Fuuz", "body": "Ignition sends each tag change and the open screen updates by itself." }
     ],
     "screenshots": []
   },
@@ -45,7 +47,8 @@
       { "text": "In the folder part-2, replace the two placeholders in subscriptions.graphql with your own ids, and run it once in the API Explorer. It creates 27 tag subscriptions.", "image": "" },
       { "text": "Open Ignition 01 in the flow designer. In each Device Subscription node, select the subscription its note names. Save and deploy.", "image": "" },
       { "text": "Switch off Edge 01, Edge 02 and Edge 03, then switch on Ignition 01.", "image": "" },
-      { "text": "For order download and andon lights, follow module 12.", "image": "" }
+      { "text": "For order download and andon lights, follow module 12.", "image": "" },
+      { "text": "For the screens, run screen-subscriptions.graphql once with your own id. It creates 33 more tag subscriptions. Then choose your Ignition device and gateway in the node Line 1 Tags of Ignition 04, save and deploy.", "image": "" }
     ],
     "after": "All four machines show their state in the MES, and Edge 01, 02 and 03 are off while Ignition 01 is on."
   }
